@@ -1,0 +1,10 @@
+[project]
+name = "session-memory"
+version = "0.1.0"
+description = "MCP server for persistent session memory across Claude Code sessions"
+requires-python = ">=3.10"
+dependencies = ["mcp"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends._legacy:_Backend"
